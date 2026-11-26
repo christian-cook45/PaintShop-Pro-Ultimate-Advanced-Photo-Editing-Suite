@@ -1,0 +1,1 @@
+# PaintShop-Pro-Ultimate-Advanced-Photo-Editing-Suite
